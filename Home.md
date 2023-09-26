@@ -6,4 +6,4 @@
 ## Current deployments
 
 - Azure: <https://cs673app.azurewebsites.net/api/helloworld/>
-- AWS: WIP
+- AWS: <http://ec2-18-188-218-59.us-east-2.compute.amazonaws.com>
